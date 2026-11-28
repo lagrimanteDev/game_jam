@@ -1,0 +1,245 @@
+[gd_scene format=3 uid="uid://dfmv05g7sqhsw"]
+
+[ext_resource type="Texture2D" uid="uid://c47auh5cdy1pd" path="res://assets/characters/Elf king/Spell/1.png" id="1_3oary"]
+[ext_resource type="Script" uid="uid://bdddj4w2xjs2a" path="res://scenes/elf_king.gd" id="1_vr2w5"]
+[ext_resource type="Texture2D" uid="uid://161ssniqw0q6" path="res://assets/characters/Elf king/Spell/2.png" id="2_vr2w5"]
+[ext_resource type="Texture2D" uid="uid://b2a0s2nvdstgq" path="res://assets/characters/Elf king/Spell/3.png" id="3_c2swn"]
+[ext_resource type="Texture2D" uid="uid://bc3n84kyrh4ui" path="res://assets/characters/Elf king/Spell/4.png" id="4_alvah"]
+[ext_resource type="Texture2D" uid="uid://duf8iopmj61v8" path="res://assets/characters/Elf king/Spell/5.png" id="5_uocrq"]
+[ext_resource type="Texture2D" uid="uid://bk7udr16f26xp" path="res://assets/characters/Elf king/Spell/6.png" id="6_cfrao"]
+[ext_resource type="Texture2D" uid="uid://k5lokd15fwga" path="res://assets/characters/Elf king/Spell/7.png" id="7_kj2k0"]
+[ext_resource type="Texture2D" uid="uid://dptryvj5ud67n" path="res://assets/characters/Elf king/Spell/8.png" id="8_tvy36"]
+[ext_resource type="Texture2D" uid="uid://c44scmxa4gaa6" path="res://assets/characters/Elf king/Spell/9.png" id="9_l6wuv"]
+[ext_resource type="Texture2D" uid="uid://cdl07ugtldfa8" path="res://assets/characters/Elf king/Spell/10.png" id="10_o2050"]
+[ext_resource type="Texture2D" uid="uid://cj6b856wcbbt8" path="res://assets/characters/Elf king/fall/1.png" id="11_qpg8r"]
+[ext_resource type="Texture2D" uid="uid://fnvwac72wodt" path="res://assets/characters/Elf king/fall/2.png" id="12_a033y"]
+[ext_resource type="Texture2D" uid="uid://c4q52wq4j1hbd" path="res://assets/characters/Elf king/fall/3.png" id="13_73qax"]
+[ext_resource type="Texture2D" uid="uid://du0ggkj88lh6p" path="res://assets/characters/Elf king/fall/4.png" id="14_v7b5r"]
+[ext_resource type="Texture2D" uid="uid://dcrinth633u0j" path="res://assets/characters/Elf king/Idle/1.png" id="15_ubpy2"]
+[ext_resource type="Texture2D" uid="uid://du3tmd6no43pe" path="res://assets/characters/Elf king/Idle/2.png" id="16_bkt2h"]
+[ext_resource type="Texture2D" uid="uid://bt7u5baeeyyyg" path="res://assets/characters/Elf king/Idle/3.png" id="17_nkexl"]
+[ext_resource type="Texture2D" uid="uid://bx85hgui1ytr8" path="res://assets/characters/Elf king/Idle/4.png" id="18_afk4d"]
+[ext_resource type="Texture2D" uid="uid://du55hbuicaonm" path="res://assets/characters/Elf king/jump/1.png" id="19_nwose"]
+[ext_resource type="Texture2D" uid="uid://dmtv1q6khstbg" path="res://assets/characters/Elf king/jump/2.png" id="20_h3aua"]
+[ext_resource type="Texture2D" uid="uid://fyky4eshst6w" path="res://assets/characters/Elf king/jump/3.png" id="21_pgvk1"]
+[ext_resource type="Texture2D" uid="uid://b6ppw5wxsgjb" path="res://assets/characters/Elf king/jump/4.png" id="22_pna4e"]
+[ext_resource type="Texture2D" uid="uid://rbt1kad78s60" path="res://assets/characters/Elf king/jump/5.png" id="23_ffko5"]
+[ext_resource type="Texture2D" uid="uid://cc3lmqjveo410" path="res://assets/characters/Elf king/jump/6.png" id="24_qxst2"]
+[ext_resource type="Texture2D" uid="uid://cejfnxofcppo0" path="res://assets/characters/Elf king/jump/7.png" id="25_rsx7n"]
+[ext_resource type="Texture2D" uid="uid://cm4u010b4h127" path="res://assets/characters/Elf king/jump/8.png" id="26_onsja"]
+[ext_resource type="Texture2D" uid="uid://dguf8t8bftibf" path="res://assets/characters/Elf king/jump/9.png" id="27_7upxc"]
+[ext_resource type="Texture2D" uid="uid://3s328ok7o4jo" path="res://assets/characters/Elf king/jump/10.png" id="28_cmdtn"]
+[ext_resource type="Texture2D" uid="uid://chwe7k3kygvie" path="res://assets/characters/Elf king/jump/11.png" id="29_ayuoo"]
+[ext_resource type="Texture2D" uid="uid://dvrod65rirpvr" path="res://assets/characters/Elf king/Run/1.png" id="30_e8g61"]
+[ext_resource type="Texture2D" uid="uid://bxvqnwdfl3bf5" path="res://assets/characters/Elf king/Run/2.png" id="31_a1s4a"]
+[ext_resource type="Texture2D" uid="uid://dvwwcky2nareh" path="res://assets/characters/Elf king/Run/3.png" id="32_a2ly7"]
+[ext_resource type="Texture2D" uid="uid://d3jv201ljq3qv" path="res://assets/characters/Elf king/Run/4.png" id="33_8qwt5"]
+[ext_resource type="Texture2D" uid="uid://dibaevu0h8cys" path="res://assets/characters/Elf king/Run/5.png" id="34_7tw31"]
+[ext_resource type="Texture2D" uid="uid://bchmra2f3jr2l" path="res://assets/characters/Elf king/Run/6.png" id="35_p6sli"]
+[ext_resource type="Texture2D" uid="uid://df7iw620q2a5s" path="res://assets/characters/Elf king/Run/7.png" id="36_oyups"]
+[ext_resource type="Texture2D" uid="uid://d2ps8kkkkj1r8" path="res://assets/characters/Elf king/Run/8.png" id="37_smc1t"]
+[ext_resource type="Texture2D" uid="uid://deenm1406nle2" path="res://assets/characters/Elf king/walk/1.png" id="38_2g5ot"]
+[ext_resource type="Texture2D" uid="uid://commcucmyino1" path="res://assets/characters/Elf king/walk/2.png" id="39_t38uv"]
+[ext_resource type="Texture2D" uid="uid://t6a3q4b8dprv" path="res://assets/characters/Elf king/walk/3.png" id="40_eup27"]
+[ext_resource type="Texture2D" uid="uid://dsbbxgac2jl7t" path="res://assets/characters/Elf king/walk/4.png" id="41_vdhrt"]
+[ext_resource type="Texture2D" uid="uid://c86mpli6fdq4j" path="res://assets/characters/Elf king/walk/5.png" id="42_hhx8c"]
+[ext_resource type="Texture2D" uid="uid://bvxm8xhlld26f" path="res://assets/characters/Elf king/walk/6.png" id="43_djcjp"]
+[ext_resource type="Texture2D" uid="uid://d3yjfturil7in" path="res://assets/characters/Elf king/walk/7.png" id="44_hxfye"]
+[ext_resource type="Texture2D" uid="uid://cof2psucrmvw0" path="res://assets/characters/Elf king/walk/8.png" id="45_ichdw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aupq3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3oary")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_vr2w5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_c2swn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_alvah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uocrq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cfrao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kj2k0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tvy36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_l6wuv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_o2050")
+}],
+"loop": 0,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_qpg8r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_a033y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_73qax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_v7b5r")
+}],
+"loop": 1,
+"name": &"fall",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_ubpy2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_bkt2h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_nkexl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_afk4d")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_nwose")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_h3aua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_pgvk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_pna4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_ffko5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_qxst2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_rsx7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_onsja")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_7upxc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_cmdtn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_ayuoo")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_e8g61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_a1s4a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_a2ly7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_8qwt5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_7tw31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_p6sli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_oyups")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_smc1t")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("38_2g5ot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_t38uv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_eup27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_vdhrt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_hhx8c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_djcjp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_hxfye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_ichdw")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_aupq3"]
+radius = 7.0
+height = 48.0
+
+[node name="Elfking" type="CharacterBody2D" unique_id=2094062320]
+script = ExtResource("1_vr2w5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1499184921]
+sprite_frames = SubResource("SpriteFrames_aupq3")
+animation = &"attack"
+autoplay = "idle"
+frame = 6
+frame_progress = 0.88587976
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2110812721]
+position = Vector2(0, 9)
+shape = SubResource("CapsuleShape2D_aupq3")
+
+[node name="RayCast2D_Left" type="RayCast2D" parent="." unique_id=1886090686]
+scale = Vector2(2, 2)
+target_position = Vector2(-9.5, 0)
+
+[node name="RayCast2D_Right" type="RayCast2D" parent="." unique_id=817747681]
+scale = Vector2(2, 2)
+target_position = Vector2(9.5, 0)
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=1995835877]
+position = Vector2(39, 7)

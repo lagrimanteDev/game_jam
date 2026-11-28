@@ -1,0 +1,35 @@
+Abyss Child GIF pack v5
+Animations: 25
+Total source frames: 239
+GIF canvas: 768x768
+FPS: 10 (100 ms/frame), loop: infinite
+No platform; no Wall Slide wall.
+Source PNGs are included byte-for-byte with native dimensions. Each whole source canvas is enlarged uniformly x8 with nearest-neighbor and centered on the common GIF canvas without cropping.
+Caption: large ornate gold italic serif inspired by the cover.
+Source PNG dimension counts: 48x48: 138, 64x64: 95, 96x48: 6
+
+air dash: 8 source frames — air_dash.gif
+bow attack: 10 source frames — bow_attack.gif
+charge: 12 source frames — charge.gif
+climb: 3 source frames — climb.gif
+Crouch idle v1: 4 source frames — Crouch_idle_v1.gif
+Crouch idle v2: 7 source frames — Crouch_idle_v2.gif
+Crouch walk: 11 source frames — Crouch_walk.gif
+dash: 11 source frames — dash.gif
+FireWater magic: 11 source frames — FireWater_magic.gif
+Green magic fire: 15 source frames — Green_magic_fire.gif
+Hand attack: 14 source frames — Hand_attack.gif
+Heal: 10 source frames — Heal.gif
+Ice cube glows: 14 source frames — Ice_cube_glows.gif
+Ice transformation: 16 source frames — Ice_transformation.gif
+idle: 6 source frames — idle.gif
+jump: 4 source frames — jump.gif
+Mimic chest: 13 source frames — Mimic_chest.gif
+Nicromant skull head: 16 source frames — Nicromant_skull_head.gif
+run: 8 source frames — run.gif
+Sword attack 1: 6 source frames — Sword_attack_1.gif
+Sword attack 2: 8 source frames — Sword_attack_2.gif
+Sword attack 3: 6 source frames — Sword_attack_3.gif
+Teleport: 16 source frames — Teleport.gif
+walk: 8 source frames — walk.gif
+wall slide: 2 source frames — wall_slide.gif

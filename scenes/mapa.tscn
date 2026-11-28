@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cd2j78u63mkfv"]
+
+[ext_resource type="PackedScene" uid="uid://dfmv05g7sqhsw" path="res://scenes/elf_king.tscn" id="1_ekubr"]
+[ext_resource type="PackedScene" uid="uid://vudtp78lhngw" path="res://scenes/enemy.tscn" id="2_u1vf7"]
+[ext_resource type="PackedScene" uid="uid://bpctnum5ttii0" path="res://scenes/enemy_bow.tscn" id="3_tfnl5"]
+[ext_resource type="Texture2D" uid="uid://c6w2xdpwdac35" path="res://assets/FUNDO.png" id="4_nrd35"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aupq3"]
+size = Vector2(1126, 26)
+
+[node name="Mapa" type="Node2D" unique_id=718786516]
+position = Vector2(545, 292)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2069644946]
+z_index = -10
+position = Vector2(28, 29)
+scale = Vector2(0.6811453, 0.6783341)
+texture = ExtResource("4_nrd35")
+
+[node name="Node2D" parent="." unique_id=2094062320 instance=ExtResource("1_ekubr")]
+position = Vector2(-280, 22)
+
+[node name="Camera2D" type="Camera2D" parent="Node2D" unique_id=442866432]
+position = Vector2(-3, -94)
+scale = Vector2(-0.9656544, 2.684465)
+zoom = Vector2(2.5, 2)
+
+[node name="RigidBody2D" type="StaticBody2D" parent="." unique_id=794969232]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1373767176]
+position = Vector2(33, 278)
+shape = SubResource("RectangleShape2D_aupq3")
+
+[node name="Enemy_BOW" parent="." unique_id=1161954134 instance=ExtResource("3_tfnl5")]
+position = Vector2(518, 240)
+
+[node name="Enemy" parent="." unique_id=738831040 instance=ExtResource("2_u1vf7")]
+position = Vector2(366, 230)

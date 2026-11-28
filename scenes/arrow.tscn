@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://7v4xufewtb4q"]
+
+[ext_resource type="Script" uid="uid://bdcjnxhyy1ebt" path="res://scenes/arrow.gd" id="1_23jat"]
+[ext_resource type="Texture2D" uid="uid://ci7vcebisyhpi" path="res://assets/Sprites/Arows1.png" id="1_umosx"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_23jat"]
+atlas = ExtResource("1_umosx")
+region = Rect2(0, 0, 32, 12)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aupq3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_23jat")
+}],
+"loop": 1,
+"name": &"arrow",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xue2j"]
+radius = 3.0
+
+[node name="Node2D" type="Area2D" unique_id=705550147]
+script = ExtResource("1_23jat")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=159216476]
+position = Vector2(0, -2)
+sprite_frames = SubResource("SpriteFrames_aupq3")
+animation = &"arrow"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2018536270]
+position = Vector2(6, 0)
+shape = SubResource("CircleShape2D_xue2j")

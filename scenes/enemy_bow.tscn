@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://bpctnum5ttii0"]
+
+[ext_resource type="Script" uid="uid://bdbd2lgehkg32" path="res://scenes/enemy_bow.gd" id="1_7mtn0"]
+[ext_resource type="Texture2D" uid="uid://belif5vbosujm" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_01.png" id="1_jd55l"]
+[ext_resource type="Texture2D" uid="uid://j67jtfq6yhy4" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_02.png" id="2_gtof8"]
+[ext_resource type="Texture2D" uid="uid://y20ytka5i1rr" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_03.png" id="3_yvnqi"]
+[ext_resource type="Texture2D" uid="uid://dvt6jitdu4axt" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_04.png" id="4_cngwq"]
+[ext_resource type="Texture2D" uid="uid://cx2ul27lvafim" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_05.png" id="5_mkoj5"]
+[ext_resource type="Texture2D" uid="uid://bxwb5ysb1j28t" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_06.png" id="6_deubn"]
+[ext_resource type="Texture2D" uid="uid://cfbw4t4iohdyi" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_07.png" id="7_xtrnu"]
+[ext_resource type="Texture2D" uid="uid://mshsgawaf83u" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_08.png" id="8_thmrl"]
+[ext_resource type="Texture2D" uid="uid://bu4vyqkdrlwaa" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_09.png" id="9_tig2r"]
+[ext_resource type="Texture2D" uid="uid://5tv0spnbx3wu" path="res://assets/characters/Abyss Child(Update)/Character_bow_attack New/Character_bow_attack_10.png" id="10_b24hl"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aupq3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jd55l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_gtof8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_yvnqi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_cngwq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mkoj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_deubn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_xtrnu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_thmrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_tig2r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_b24hl")
+}],
+"loop": 1,
+"name": &"bow_attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jd55l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_gtof8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_yvnqi")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_wjec0"]
+radius = 3.0
+height = 18.0
+
+[node name="Enemy_BOW" type="CharacterBody2D" unique_id=738831040 groups=["enemys"]]
+scale = Vector2(2, 2)
+script = ExtResource("1_7mtn0")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1315935714]
+sprite_frames = SubResource("SpriteFrames_aupq3")
+animation = &"bow_attack"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1988998617]
+shape = SubResource("CapsuleShape2D_wjec0")
+
+[node name="RayCast2D_Left" type="RayCast2D" parent="." unique_id=2044069135]
+position = Vector2(0, 0.5)
+target_position = Vector2(-8, 0)
+
+[node name="RayCast2D_Right" type="RayCast2D" parent="." unique_id=1503394146]
+position = Vector2(0, 0.5)
+target_position = Vector2(8, 0)
+
+[node name="Muzzle" type="Marker2D" parent="." unique_id=1880407135]

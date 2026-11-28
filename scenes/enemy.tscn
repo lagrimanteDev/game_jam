@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://vudtp78lhngw"]
+
+[ext_resource type="Texture2D" uid="uid://ciatw2g2pdehv" path="res://assets/characters/Abyss Child(Update)/Character_run New/Character_run_00.png" id="1_g0wcc"]
+[ext_resource type="Script" uid="uid://bvngfi45twn8l" path="res://scenes/enemy.gd" id="1_s1ycm"]
+[ext_resource type="Texture2D" uid="uid://dqd4tul5d31i0" path="res://assets/characters/Abyss Child(Update)/Character_run New/Character_run_01.png" id="2_s1ycm"]
+[ext_resource type="Texture2D" uid="uid://d25tu3dis0it6" path="res://assets/characters/Abyss Child(Update)/Character_run New/Character_run_02.png" id="3_shcg2"]
+[ext_resource type="Texture2D" uid="uid://ccmyafukuxk5x" path="res://assets/characters/Abyss Child(Update)/Character_run New/Character_run_03.png" id="4_ile5s"]
+[ext_resource type="Texture2D" uid="uid://dl264al3bmie4" path="res://assets/characters/Abyss Child(Update)/Character_run New/Character_run_04.png" id="5_1x4g4"]
+[ext_resource type="Texture2D" uid="uid://0wxtk6y7ehor" path="res://assets/characters/Abyss Child(Update)/Character_run New/Character_run_05.png" id="6_2pwtc"]
+[ext_resource type="Texture2D" uid="uid://dglrnmcrg65v4" path="res://assets/characters/Abyss Child(Update)/Character_run New/Character_run_06.png" id="7_rogs8"]
+[ext_resource type="Texture2D" uid="uid://b5ffsxcws0ttw" path="res://assets/characters/Abyss Child(Update)/Character_run New/Character_run_07.png" id="8_wrm80"]
+[ext_resource type="Texture2D" uid="uid://f3x07osy36lx" path="res://assets/characters/Abyss Child(Update)/character_Crouch_idle_v2 New/character_Crouch_idle_v2_00.png" id="11_t3vcr"]
+[ext_resource type="Texture2D" uid="uid://daw5oa05o70te" path="res://assets/characters/Abyss Child(Update)/character_Crouch_idle_v2 New/character_Crouch_idle_v2_01.png" id="12_qaulx"]
+[ext_resource type="Texture2D" uid="uid://c542hovo7sisb" path="res://assets/characters/Abyss Child(Update)/character_Crouch_idle_v2 New/character_Crouch_idle_v2_02.png" id="13_1f82d"]
+[ext_resource type="Texture2D" uid="uid://syxb2cbtd56r" path="res://assets/characters/Abyss Child(Update)/character_Crouch_idle_v2 New/character_Crouch_idle_v2_03.png" id="14_lioqc"]
+[ext_resource type="Texture2D" uid="uid://dyscaqqwfsubh" path="res://assets/characters/Abyss Child(Update)/character_Crouch_idle_v2 New/character_Crouch_idle_v2_04.png" id="15_0lg75"]
+[ext_resource type="Texture2D" uid="uid://dr5wfqd0uvkjk" path="res://assets/characters/Abyss Child(Update)/character_Crouch_idle_v2 New/character_Crouch_idle_v2_05.png" id="16_lsnsy"]
+[ext_resource type="Texture2D" uid="uid://dw8ihgt1yr7kt" path="res://assets/characters/Abyss Child(Update)/character_Crouch_idle_v2 New/character_Crouch_idle_v2_06.png" id="17_thsr5"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aupq3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_g0wcc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_s1ycm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_shcg2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ile5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1x4g4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2pwtc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rogs8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_wrm80")
+}],
+"loop": 1,
+"name": &"attack",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("11_t3vcr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qaulx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_1f82d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_lioqc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_0lg75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lsnsy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_thsr5")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 12.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6awcb"]
+radius = 3.0
+height = 13.0
+
+[node name="Enemy" type="CharacterBody2D" unique_id=738831040 groups=["enemys"]]
+light_mask = 2
+scale = Vector2(2, 2)
+script = ExtResource("1_s1ycm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1315935714]
+position = Vector2(4.5, 5.5)
+sprite_frames = SubResource("SpriteFrames_aupq3")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1988998617]
+position = Vector2(7, 8)
+shape = SubResource("CapsuleShape2D_6awcb")
+
+[node name="RayCast2D_Left" type="RayCast2D" parent="." unique_id=1576016596]
+position = Vector2(7, 8)
+target_position = Vector2(-8, 0)
+
+[node name="RayCast2D_Right" type="RayCast2D" parent="." unique_id=99551670]
+position = Vector2(7, 8)
+target_position = Vector2(8, 0)
